@@ -1,4 +1,7 @@
-# Virtual environments
+# Arquivos de ambiente e tokens sensíveis
 .env
-.venv
-.git
+
+# Cache do Python
+__pycache__/
+*.pyc
+venv/
