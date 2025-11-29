@@ -1,1 +1,4 @@
+# Virtual environments
 .env
+.venv
+.git
